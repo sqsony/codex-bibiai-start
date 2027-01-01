@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5f7f4"><meta name="description" content="跟着原图完成安装 Codex、安装 CC Switch、配置体验账号、导入配置和发送测试任务。">
+<title>Codex 体验指南 · 跟着做，5 步就能上手</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="masthead"><div class="mast-inner">
+  <a class="brand" href="#step-1" aria-label="Codex 体验指南首页"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M8 8h16v16H8z" stroke="currentColor" stroke-width="1.6" rx="4"/><path d="m11 13 4 3-4 3m6 0h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><strong>Codex 体验指南</strong><small>零基础 · 图文实操</small></span></a>
+  <span class="head-note"><span class="status-dot"></span> 不用懂代码，跟着做就好</span>
+</div></header>
+<main class="shell">
+  <section class="overview" aria-label="教程进度">
+    <div class="overview-head"><span class="eyebrow">YOUR QUICK START <span class="divider">/</span> 你的入门路线</span><span id="progressLabel" class="progress-label">已完成 0 / 5 步</span></div>
+    <nav id="stepsNav" class="step-nav" aria-label="五个教程步骤"></nav>
+    <div class="progress-track" role="progressbar" aria-label="教程完成进度" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0"><span id="progressBar"></span></div>
+  </section>
+  <div class="workbench">
+    <article id="lesson" class="lesson" aria-labelledby="lessonTitle" aria-live="polite"></article>
+    <aside class="action-side" aria-label="确认完成并继续"><div class="action-panel" id="actions"></div><div class="side-help"><span class="help-symbol">?</span><div><strong>卡住了也没关系</strong><p>先对照截图检查一遍，不确定时可以在群里询问管理员。不用急着点下一步。</p></div></div></aside>
+  </div>
+  <footer><span>Codex × CC Switch × BiBiAi</span><span>非官方体验教程 · 截图来自配套文档，账号信息已作遮挡。</span></footer>
+</main>
+<dialog id="zoomDialog" aria-label="查看放大的操作截图"><div class="zoom-head"><span id="zoomCaption">操作截图</span><button id="closeZoom" type="button" aria-label="关闭截图">×</button></div><img id="zoomImage" alt=""></dialog>
+<div id="toast" role="status" class="toast" hidden></div>
+<script src="app.js" defer></script>
+</body></html>
